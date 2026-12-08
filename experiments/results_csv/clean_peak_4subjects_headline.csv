@@ -1,0 +1,7 @@
+subject,korean_name,clean_subset,n_trials,loso_16ch_auc,loso_16ch_bacc,loso_lowch_montage,loso_lowch_auc,loso_lowch_bacc,loro_lowch_auc,loro_lowch_bacc,cv10_lowch_auc,cv10_lowch_bacc
+WMJ,우민지,Top4_2Dates (0811 R1-2 + 0820 R1-2) / BestDay 0820,240,0.8511,0.7708,7ch_PM_NoCAR,0.9020,0.8333,0.9413,0.8704,0.9503,0.8952
+KGE,강고은,FirstRuns_3Dates (0804 R1 + 0813 R1 + 0820 R1) [5Runs: 0.824/77.3%],180,0.8875,0.8222,7ch_PM / 5ch_PM,0.8854,0.8333,0.8854,0.8333,0.8765,0.8333
+OYJ,오예진,PeakClean_2Dates (0805 R1-2 + 0819 R3) [5Runs: 0.767/70.9%],162,0.6303,0.6308,5ch_PM / 6ch_PM,0.7888,0.7326,0.7892,0.7503,0.7937,0.7503
+KHY,김희영,Clean4_ArtGate90 (0811 R1,4,5 + 0819 R1),216,0.6043,0.6070,6ch_PM_LocCAR,0.7003,0.6665,0.6983,0.6627,0.6676,0.6728
+MEAN_PEAK,4인평균(고집중세트),4Subj_PeakClean_Cohort,798,0.7433,0.7077,5_to_7ch_PM,0.8191,0.7664,0.8286,0.7792,0.8220,0.7879
+MEAN_5RUNS,4인평균(5런표준세트),4Subj_5Runs_ArtGate90_Cohort,1011,0.7311,0.6867,5_to_7ch_PM,0.7977,0.7446,0.8005,0.7538,-,-

@@ -1,13 +1,13 @@
-# online1.py dependencies
-#
-# Python standard-library modules (argparse, csv, random, threading, time,
-# datetime, pathlib) are not listed here.
+# Real-time EEG & MI-BCI Experiment Dependencies
+# Python 3.10+ recommended
 
 numpy
 scipy
+pandas
+matplotlib
 joblib
-psychopy
-explorepy
-scikit-learn==1.9.0
+scikit-learn>=1.5.0
 pyriemann
 mne
+explorepy
+psychopy

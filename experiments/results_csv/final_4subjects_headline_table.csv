@@ -1,0 +1,6 @@
+subject,korean_name,dataset,n_trials,historical_16ch_auc,historical_16ch_bacc,loro_16ch_auc,loro_16ch_bacc,loro_lowch_montage,loro_lowch_auc,loro_lowch_bacc,loso_16ch_auc,loso_16ch_bacc,loso_7chPM_auc,loso_7chPM_bacc,loso_best_lowch_montage,loso_best_lowch_auc,loso_best_lowch_bacc,kappa_improvement_7chPM_x,csp_nonmotor_leakage_pct,cz_orthogonality_pct
+WMJ,우민지,RefCurated_6Runs,360,0.8878,0.8220,0.8910,0.8306,7ch_PM_NoCAR (7ch_T: 0.8755),0.8730,0.8028,0.8006,0.7111,0.8526,0.7639,5ch_PM_NoCAR,0.8550,0.7889,1047.4,41.8,89.4
+OYJ,오예진,RefCurated_6Runs,360,0.7800,0.7060,0.7082,0.6500,8ch_PM_Par / 6ch_PM,0.7803,0.7111,0.6597,0.6139,0.7208,0.6833,6ch_PM_LocCAR (8ch: 0.7343),0.7283,0.6861,918.3,54.9,77.8
+KGE,강고은,RefCurated_10Runs_3Dates,583,0.6730,0.6180,0.7843,0.7153,7ch_PM_NoCAR (5ch_PM BA: 0.7272),0.7785,0.7187,0.7417,0.6775,0.7539,0.6982,5ch_PM_NoCAR,0.7730,0.7204,843.4,43.5,78.0
+KHY,김희영,CleanRuns_2Dates (All600 LOSO: 0.607),300,0.6250,0.5830,0.6647,0.6267,6ch_PM_LocCAR,0.6296,0.6133,0.6154,0.5767,0.6113,0.5767,7ch_PM_LocCAR,0.6113,0.5767,717.8,46.4,81.2
+MEAN_4SUBJ,4인평균,Cohort_Summary,1543,0.7415,0.6823,0.7621,0.7057,LowCh_5_to_8ch,0.7654,0.7115,0.7044,0.6448,0.7347,0.6805,Optimal_5_to_7ch_PM,0.7419,0.6930,881.7,46.6,81.6
